@@ -1,0 +1,14 @@
+streamlit
+pandas
+numpy
+python-dotenv
+sentence-transformers
+faiss-cpu
+gspread
+google-auth-oauthlib
+google-auth-httplib2
+altair
+ollama
+wikipedia-api
+oauth2client
+requests
